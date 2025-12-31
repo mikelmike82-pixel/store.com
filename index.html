@@ -1,0 +1,2604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW Wallpaper Hub | Premium Digital Wallpapers for True Enthusiasts</title>
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏁</text></svg>">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ===== EXTRAORDINARY COLOR THEME ===== */
+        :root {
+            /* Vibrant BMW-Inspired Gradient Colors */
+            --bmw-blue: #0066b1;
+            --bmw-blue-light: #00a8ff;
+            --bmw-blue-dark: #004a7f;
+            --electric-blue: #00eeff;
+            --neon-cyan: #00fff7;
+            --purple-accent: #9d4edd;
+            --pink-accent: #ff2a6d;
+            --gold-accent: #ffb347;
+            --custom-green: #2ecc71;
+            --custom-green-light: #00ff95;
+            
+            /* Dark Theme with Blue Tones */
+            --dark-bg: #0a0a14;
+            --dark-card: #121225;
+            --dark-border: #2a2a4a;
+            --dark-text: #e0e0ff;
+            --dark-text-secondary: #a0a0d0;
+            
+            /* Gradient Variables */
+            --gradient-primary: linear-gradient(135deg, var(--bmw-blue), var(--purple-accent), var(--electric-blue));
+            --gradient-secondary: linear-gradient(135deg, var(--pink-accent), var(--gold-accent), var(--neon-cyan));
+            --gradient-custom: linear-gradient(135deg, var(--custom-green), var(--custom-green-light), var(--electric-blue));
+            --gradient-dark: linear-gradient(135deg, #121225, #1a1a35, #0a0a14);
+            --gradient-card: linear-gradient(135deg, rgba(18, 18, 37, 0.9), rgba(30, 30, 60, 0.8));
+            
+            /* UI Elements */
+            --radius-sm: 10px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --radius-xl: 32px;
+            --shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+            --shadow-light: 0 10px 30px rgba(0, 102, 177, 0.3);
+            --shadow-neon: 0 0 20px rgba(0, 255, 247, 0.5);
+            --shadow-green: 0 0 20px rgba(46, 204, 113, 0.5);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            
+            /* Spacing */
+            --space-xs: 0.75rem;
+            --space-sm: 1.25rem;
+            --space-md: 2rem;
+            --space-lg: 3.5rem;
+            --space-xl: 5rem;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            font-size: 16px;
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--dark-bg);
+            color: var(--dark-text);
+            line-height: 1.7;
+            overflow-x: hidden;
+            min-height: 100vh;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(0, 102, 177, 0.1) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(157, 78, 221, 0.1) 0%, transparent 20%),
+                radial-gradient(circle at 50% 50%, rgba(0, 255, 247, 0.05) 0%, transparent 30%);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: var(--space-sm);
+            background: linear-gradient(to right, var(--electric-blue), var(--neon-cyan));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+        }
+        
+        h2 {
+            font-size: 2.5rem;
+        }
+        
+        h3 {
+            font-size: 1.8rem;
+        }
+        
+        p {
+            margin-bottom: var(--space-sm);
+            color: var(--dark-text-secondary);
+            font-size: 1.1rem;
+        }
+        
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        ul {
+            list-style: none;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            border-radius: var(--radius-md);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 var(--space-md);
+        }
+        
+        section {
+            padding: var(--space-xl) 0;
+            position: relative;
+        }
+        
+        /* ===== CUSTOM WALLPAPER FLOATING ELEMENT ===== */
+        .custom-wallpaper-float {
+            position: fixed;
+            top: 50%;
+            left: 0;
+            transform: translateY(-50%);
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            animation: slideInLeft 1s ease-out 0.5s both;
+        }
+        
+        .custom-wallpaper-trigger {
+            background: var(--gradient-custom);
+            color: white;
+            padding: var(--space-sm) var(--space-md);
+            border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+            box-shadow: var(--shadow);
+            font-weight: 800;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            border: none;
+            border-left: none;
+            white-space: nowrap;
+            max-width: 300px;
+        }
+        
+        .custom-wallpaper-trigger::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: var(--transition);
+        }
+        
+        .custom-wallpaper-trigger:hover::before {
+            left: 100%;
+        }
+        
+        .custom-wallpaper-trigger:hover {
+            transform: translateX(10px);
+            box-shadow: 0 10px 30px rgba(46, 204, 113, 0.5);
+        }
+        
+        .custom-wallpaper-trigger i {
+            font-size: 1.3rem;
+            animation: pulse 2s infinite;
+        }
+        
+        .custom-wallpaper-panel {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.9);
+            background: var(--gradient-dark);
+            border: 2px solid var(--custom-green);
+            border-radius: var(--radius-xl);
+            padding: var(--space-lg);
+            width: 90%;
+            max-width: 500px;
+            z-index: 1002;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+        
+        .custom-wallpaper-panel.active {
+            opacity: 1;
+            visibility: visible;
+            transform: translate(-50%, -50%) scale(1);
+        }
+        
+        .custom-wallpaper-panel h3 {
+            background: var(--gradient-custom);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-align: center;
+            margin-bottom: var(--space-md);
+        }
+        
+        .custom-wallpaper-panel p {
+            text-align: center;
+            margin-bottom: var(--space-lg);
+        }
+        
+        .custom-wallpaper-options {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--space-sm);
+            margin-bottom: var(--space-lg);
+        }
+        
+        .custom-option {
+            background: var(--dark-card);
+            border: 1px solid var(--dark-border);
+            border-radius: var(--radius-md);
+            padding: var(--space-md);
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+        }
+        
+        .custom-option:hover {
+            border-color: var(--custom-green);
+            background: rgba(46, 204, 113, 0.05);
+            transform: translateY(-5px);
+        }
+        
+        .custom-option i {
+            color: var(--custom-green);
+            font-size: 1.5rem;
+        }
+        
+        .custom-close {
+            position: absolute;
+            top: var(--space-sm);
+            right: var(--space-sm);
+            background: transparent;
+            border: none;
+            color: var(--dark-text-secondary);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+        
+        .custom-close:hover {
+            color: var(--custom-green);
+            background: rgba(46, 204, 113, 0.1);
+        }
+        
+        .custom-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(5px);
+            z-index: 1001;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+        
+        .custom-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        /* ===== HEADER & NAVIGATION ===== */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: var(--space-sm) 0;
+            background: rgba(10, 10, 20, 0.95);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid var(--dark-border);
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+        }
+        
+        .header.scrolled {
+            padding: var(--space-xs) 0;
+            background: rgba(10, 10, 20, 0.98);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+            font-weight: 900;
+            font-size: 1.8rem;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .logo-icon {
+            font-size: 2.2rem;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .nav-toggle {
+            display: block;
+            background: none;
+            border: none;
+            color: var(--light-text);
+            font-size: 1.8rem;
+            cursor: pointer;
+            transition: var(--transition);
+            z-index: 1001;
+        }
+        
+        .nav-toggle:hover {
+            color: var(--electric-blue);
+        }
+        
+        .nav-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 300px;
+            height: 100vh;
+            background: var(--gradient-dark);
+            padding: var(--space-xl) var(--space-lg);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .nav-menu.active {
+            right: 0;
+        }
+        
+        .nav-list {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-lg);
+        }
+        
+        .nav-link {
+            font-weight: 600;
+            font-size: 1.3rem;
+            padding: var(--space-xs) 0;
+            position: relative;
+            transition: var(--transition);
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-primary);
+            transition: var(--transition);
+            border-radius: 2px;
+        }
+        
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            color: var(--electric-blue);
+        }
+        
+        .shop-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-xs);
+            background: var(--gradient-primary);
+            color: white;
+            padding: var(--space-xs) var(--space-lg);
+            border-radius: var(--radius-xl);
+            font-weight: 700;
+            font-size: 1rem;
+            transition: var(--transition);
+            box-shadow: var(--shadow-light);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .shop-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-secondary);
+            transition: var(--transition);
+            z-index: -1;
+        }
+        
+        .shop-btn:hover::before {
+            left: 0;
+        }
+        
+        .shop-btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 20px 40px rgba(0, 102, 177, 0.4);
+        }
+        
+        /* ===== HERO SECTION ===== */
+        .hero {
+            padding-top: calc(var(--space-xl) + 100px);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(0, 168, 255, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(157, 78, 221, 0.15) 0%, transparent 40%);
+            z-index: -1;
+        }
+        
+        .hero-content {
+            max-width: 900px;
+            text-align: center;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: var(--space-md);
+            text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 1s ease;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.4rem;
+            margin-bottom: var(--space-lg);
+            color: var(--dark-text);
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 300;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: var(--gradient-primary);
+            color: white;
+            padding: var(--space-md) var(--space-xl);
+            border-radius: var(--radius-xl);
+            font-weight: 800;
+            font-size: 1.2rem;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            margin-bottom: var(--space-xl);
+            box-shadow: 
+                0 20px 40px rgba(0, 102, 177, 0.4),
+                0 0 0 1px rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+        
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-secondary);
+            transition: var(--transition);
+            z-index: -1;
+        }
+        
+        .cta-button:hover::before {
+            left: 0;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 
+                0 30px 60px rgba(0, 102, 177, 0.5),
+                0 0 30px rgba(0, 255, 247, 0.3);
+        }
+        
+        /* ===== CUSTOM WALLPAPER BANNER ===== */
+        .custom-banner {
+            background: var(--gradient-custom);
+            padding: var(--space-sm);
+            text-align: center;
+            margin: var(--space-lg) 0;
+            border-radius: var(--radius-lg);
+            position: relative;
+            overflow: hidden;
+            animation: pulseBackground 3s infinite;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .custom-banner:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-green);
+        }
+        
+        .custom-banner-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-sm);
+            flex-wrap: wrap;
+        }
+        
+        .custom-banner i {
+            font-size: 1.5rem;
+            animation: bounce 2s infinite;
+        }
+        
+        .custom-banner-text {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: white;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* ===== GLASSMORPHISM CARDS ===== */
+        .glass-card {
+            background: var(--gradient-card);
+            backdrop-filter: blur(20px);
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: var(--space-lg);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), transparent);
+            z-index: -1;
+        }
+        
+        .glass-card:hover {
+            transform: translateY(-20px) scale(1.02);
+            border-color: rgba(0, 255, 247, 0.3);
+            box-shadow: 
+                0 30px 60px rgba(0, 0, 0, 0.5),
+                0 0 0 1px rgba(0, 255, 247, 0.1);
+        }
+        
+        /* ===== FEATURED PRODUCTS ===== */
+        .section-title {
+            text-align: center;
+            margin-bottom: var(--space-lg);
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+            padding-bottom: var(--space-sm);
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient-primary);
+            border-radius: 2px;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--space-lg);
+            margin-bottom: var(--space-xl);
+        }
+        
+        .product-card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        
+        .product-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: var(--radius-lg);
+            margin-bottom: var(--space-md);
+            transition: var(--transition);
+        }
+        
+        .product-card:hover .product-image {
+            transform: scale(1.05);
+        }
+        
+        .product-title {
+            font-size: 1.5rem;
+            margin-bottom: var(--space-xs);
+        }
+        
+        .product-price {
+            font-size: 2rem;
+            font-weight: 900;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: var(--space-md);
+        }
+        
+        .btn-outline {
+            display: inline-block;
+            background: transparent;
+            color: var(--electric-blue);
+            padding: var(--space-sm) var(--space-md);
+            border-radius: var(--radius-xl);
+            font-weight: 700;
+            border: 2px solid var(--electric-blue);
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            margin-top: auto;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .btn-outline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-primary);
+            transition: var(--transition);
+            z-index: -1;
+        }
+        
+        .btn-outline:hover::before {
+            left: 0;
+        }
+        
+        .btn-outline:hover {
+            color: white;
+            border-color: transparent;
+            transform: translateY(-5px);
+        }
+        
+        /* ===== STEPS SECTION ===== */
+        .steps-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--space-lg);
+        }
+        
+        .step {
+            text-align: center;
+            padding: var(--space-lg);
+            position: relative;
+        }
+        
+        .step-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 80px;
+            height: 80px;
+            background: var(--gradient-primary);
+            color: white;
+            font-weight: 900;
+            font-size: 2rem;
+            border-radius: 50%;
+            margin-bottom: var(--space-md);
+            box-shadow: var(--shadow-light);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .step-number::after {
+            content: '';
+            position: absolute;
+            top: -5px;
+            left: -5px;
+            right: -5px;
+            bottom: -5px;
+            background: var(--gradient-secondary);
+            border-radius: 50%;
+            z-index: -1;
+            opacity: 0;
+            transition: var(--transition);
+        }
+        
+        .step:hover .step-number::after {
+            opacity: 1;
+            transform: scale(1.1);
+        }
+        
+        /* ===== SOCIAL PROOF ===== */
+        .social-proof {
+            text-align: center;
+            padding: var(--space-lg);
+            border-top: 1px solid var(--dark-border);
+            border-bottom: 1px solid var(--dark-border);
+            margin: var(--space-xl) 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .social-proof::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(0, 168, 255, 0.1), transparent);
+            transform: translateX(-100%);
+            animation: shimmer 3s infinite;
+        }
+        
+        .social-proof-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--electric-blue);
+            margin-bottom: var(--space-md);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-lg);
+            font-size: 2.2rem;
+        }
+        
+        .social-icon {
+            transition: var(--transition);
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            border: 2px solid transparent;
+            background-origin: border-box;
+            background-clip: content-box, border-box;
+            background-image: linear-gradient(var(--dark-card), var(--dark-card)), var(--gradient-primary);
+        }
+        
+        .social-icon:hover {
+            transform: translateY(-10px) scale(1.2);
+            background-image: linear-gradient(var(--dark-card), var(--dark-card)), var(--gradient-secondary);
+            box-shadow: var(--shadow-neon);
+        }
+        
+        /* ===== PRODUCT DETAIL PAGES ===== */
+        .product-detail {
+            padding-top: 120px;
+        }
+        
+        .product-gallery {
+            margin-bottom: var(--space-lg);
+        }
+        
+        .gallery-main {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: var(--radius-lg);
+            margin-bottom: var(--space-md);
+            box-shadow: var(--shadow);
+        }
+        
+        .gallery-thumbs {
+            display: flex;
+            gap: var(--space-sm);
+            overflow-x: auto;
+            padding-bottom: var(--space-sm);
+        }
+        
+        .thumb {
+            width: 100px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            opacity: 0.7;
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+        
+        .thumb.active, .thumb:hover {
+            opacity: 1;
+            border: 2px solid var(--electric-blue);
+            transform: scale(1.1);
+        }
+        
+        .product-info-list {
+            margin-bottom: var(--space-lg);
+        }
+        
+        .info-item {
+            display: flex;
+            justify-content: space-between;
+            padding: var(--space-sm) 0;
+            border-bottom: 1px solid var(--dark-border);
+        }
+        
+        .buy-now-btn {
+            width: 100%;
+            padding: var(--space-md);
+            font-size: 1.3rem;
+            margin-top: var(--space-md);
+        }
+        
+        /* ===== CHECKOUT FLOW ===== */
+        .checkout-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding-top: 120px;
+        }
+        
+        .checkout-step {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        .checkout-step.active {
+            display: block;
+        }
+        
+        .location-options {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--space-md);
+            margin: var(--space-lg) 0;
+        }
+        
+        .location-option {
+            padding: var(--space-lg);
+            border: 2px solid var(--dark-border);
+            border-radius: var(--radius-lg);
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .location-option::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-primary);
+            opacity: 0;
+            transition: var(--transition);
+            z-index: -1;
+        }
+        
+        .location-option:hover {
+            border-color: var(--electric-blue);
+            transform: translateY(-10px);
+        }
+        
+        .location-option.selected {
+            border-color: var(--electric-blue);
+            background: rgba(0, 168, 255, 0.1);
+        }
+        
+        .location-option.selected::before {
+            opacity: 0.1;
+        }
+        
+        .payment-details {
+            background: rgba(0, 102, 177, 0.05);
+            border: 1px solid var(--electric-blue);
+            border-radius: var(--radius-lg);
+            padding: var(--space-lg);
+            margin: var(--space-lg) 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .payment-details::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(0, 255, 247, 0.1), transparent);
+            transform: rotate(45deg);
+            animation: shine 3s infinite;
+        }
+        
+        .payment-info {
+            margin-bottom: var(--space-md);
+            padding: var(--space-md);
+            background: rgba(18, 18, 37, 0.7);
+            border-radius: var(--radius-md);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .payment-method {
+            display: flex;
+            align-items: center;
+            gap: var(--space-md);
+            margin-bottom: var(--space-lg);
+            padding: var(--space-md);
+            background: rgba(18, 18, 37, 0.7);
+            border-radius: var(--radius-md);
+        }
+        
+        .payment-icon {
+            font-size: 2.5rem;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .form-group {
+            margin-bottom: var(--space-md);
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: var(--space-xs);
+            font-weight: 600;
+            color: var(--electric-blue);
+        }
+        
+        .form-input {
+            width: 100%;
+            padding: var(--space-md);
+            background: rgba(18, 18, 37, 0.7);
+            border: 1px solid var(--dark-border);
+            border-radius: var(--radius-md);
+            color: var(--light-text);
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+        
+        .form-input:focus {
+            outline: none;
+            border-color: var(--electric-blue);
+            box-shadow: 0 0 0 3px rgba(0, 168, 255, 0.2);
+        }
+        
+        .file-upload {
+            padding: var(--space-lg);
+            border: 3px dashed var(--dark-border);
+            border-radius: var(--radius-lg);
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .file-upload:hover {
+            border-color: var(--electric-blue);
+            background: rgba(0, 168, 255, 0.05);
+            transform: translateY(-5px);
+        }
+        
+        .file-upload-icon {
+            font-size: 3.5rem;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: var(--space-md);
+        }
+        
+        .btn-primary {
+            display: inline-block;
+            background: var(--gradient-primary);
+            color: white;
+            padding: var(--space-md) var(--space-lg);
+            border-radius: var(--radius-xl);
+            font-weight: 700;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 100%;
+            font-size: 1.2rem;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            box-shadow: var(--shadow-light);
+        }
+        
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-secondary);
+            transition: var(--transition);
+            z-index: -1;
+        }
+        
+        .btn-primary:hover::before {
+            left: 0;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 102, 177, 0.5);
+        }
+        
+        .btn-secondary {
+            display: inline-block;
+            background: transparent;
+            color: var(--dark-text);
+            padding: var(--space-md) var(--space-lg);
+            border-radius: var(--radius-xl);
+            font-weight: 700;
+            border: 2px solid var(--dark-border);
+            cursor: pointer;
+            transition: var(--transition);
+            width: 100%;
+            font-size: 1.2rem;
+        }
+        
+        .btn-secondary:hover {
+            border-color: var(--electric-blue);
+            color: var(--electric-blue);
+            transform: translateY(-5px);
+        }
+        
+        .success-message {
+            text-align: center;
+            padding: var(--space-xl) 0;
+        }
+        
+        .success-icon {
+            font-size: 6rem;
+            background: linear-gradient(135deg, #4CAF50, #00ff88);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: var(--space-lg);
+            animation: pulse 2s infinite;
+        }
+        
+        /* ===== ABOUT & CONTACT PAGES ===== */
+        .about-content, .contact-content {
+            padding-top: 120px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .contact-options {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--space-lg);
+            margin: var(--space-lg) 0;
+        }
+        
+        .contact-option {
+            display: flex;
+            align-items: center;
+            gap: var(--space-md);
+            padding: var(--space-lg);
+            border-radius: var(--radius-lg);
+            background: var(--gradient-card);
+            transition: var(--transition);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .contact-option:hover {
+            transform: translateY(-15px);
+            border-color: var(--electric-blue);
+            box-shadow: var(--shadow-neon);
+        }
+        
+        .contact-icon {
+            font-size: 2.5rem;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        /* ===== FLOATING WHATSAPP BUTTON ===== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+            z-index: 998;
+            transition: var(--transition);
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.2) rotate(10deg);
+            box-shadow: 0 15px 40px rgba(37, 211, 102, 0.6);
+        }
+        
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--gradient-dark);
+            padding: var(--space-xl) 0;
+            border-top: 1px solid var(--dark-border);
+            margin-top: var(--space-xl);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent, rgba(0, 168, 255, 0.05), transparent);
+            transform: translateX(-100%);
+            animation: shimmer 5s infinite;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--space-lg);
+        }
+        
+        .footer-logo {
+            font-size: 2rem;
+            font-weight: 900;
+            margin-bottom: var(--space-md);
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: var(--space-lg);
+            border-top: 1px solid var(--dark-border);
+            margin-top: var(--space-lg);
+            color: var(--dark-text-secondary);
+        }
+        
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+        
+        @keyframes shine {
+            0% {
+                transform: rotate(45deg) translateX(-100%);
+            }
+            100% {
+                transform: rotate(45deg) translateX(100%);
+            }
+        }
+        
+        @keyframes shimmer {
+            0% {
+                transform: translateX(-100%);
+            }
+            100% {
+                transform: translateX(100%);
+            }
+        }
+        
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-100%) translateY(-50%);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0) translateY(-50%);
+            }
+        }
+        
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        @keyframes pulseBackground {
+            0%, 100% {
+                background: var(--gradient-custom);
+            }
+            50% {
+                background: linear-gradient(135deg, var(--custom-green-light), var(--custom-green), var(--electric-blue));
+            }
+        }
+        
+        /* ===== MEDIA QUERIES ===== */
+        @media screen and (min-width: 768px) {
+            h1 {
+                font-size: 5rem;
+            }
+            
+            h2 {
+                font-size: 3rem;
+            }
+            
+            .nav-toggle {
+                display: none;
+            }
+            
+            .nav-menu {
+                position: static;
+                transform: none;
+                opacity: 1;
+                visibility: visible;
+                background: transparent;
+                padding: 0;
+                box-shadow: none;
+                height: auto;
+                width: auto;
+                flex-direction: row;
+            }
+            
+            .nav-list {
+                flex-direction: row;
+                align-items: center;
+                gap: var(--space-lg);
+            }
+            
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .steps-container {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .location-options {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .footer-content {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .contact-options {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .gallery-main {
+                height: 500px;
+            }
+            
+            .custom-wallpaper-trigger {
+                padding: var(--space-sm) var(--space-lg);
+                font-size: 1.1rem;
+            }
+            
+            .custom-options {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media screen and (min-width: 992px) {
+            .products-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .product-detail {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: var(--space-xl);
+            }
+            
+            .gallery-main {
+                height: 600px;
+            }
+            
+            .custom-wallpaper-trigger {
+                font-size: 1.2rem;
+                padding: var(--space-md) var(--space-xl);
+            }
+        }
+        
+        @media screen and (max-width: 768px) {
+            .custom-wallpaper-float {
+                top: auto;
+                bottom: 100px;
+                left: 0;
+                transform: none;
+            }
+            
+            .custom-wallpaper-trigger {
+                padding: var(--space-xs) var(--space-sm);
+                font-size: 0.9rem;
+            }
+        }
+        
+        /* ===== UTILITY CLASSES ===== */
+        .text-center {
+            text-align: center;
+        }
+        
+        .text-gradient {
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .text-neon {
+            color: var(--neon-cyan);
+            text-shadow: 0 0 10px rgba(0, 255, 247, 0.5);
+        }
+        
+        .mb-sm {
+            margin-bottom: var(--space-sm);
+        }
+        
+        .mb-md {
+            margin-bottom: var(--space-md);
+        }
+        
+        .mb-lg {
+            margin-bottom: var(--space-lg);
+        }
+        
+        .mt-sm {
+            margin-top: var(--space-sm);
+        }
+        
+        .mt-md {
+            margin-top: var(--space-md);
+        }
+        
+        .mt-lg {
+            margin-top: var(--space-lg);
+        }
+        
+        .hidden {
+            display: none !important;
+        }
+        
+        .visible {
+            display: block !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- Custom Wallpaper Floating Element -->
+    <div class="custom-wallpaper-float">
+        <button class="custom-wallpaper-trigger" id="customTrigger">
+            <i class="fas fa-palette"></i>
+            <span>Custom Wallpaper?</span>
+        </button>
+    </div>
+    
+    <!-- Custom Wallpaper Panel (Modal) -->
+    <div class="custom-overlay" id="customOverlay"></div>
+    <div class="custom-wallpaper-panel" id="customPanel">
+        <button class="custom-close" id="customClose">
+            <i class="fas fa-times"></i>
+        </button>
+        <h3>✨ Custom BMW Wallpaper Request</h3>
+        <p>Want a personalized BMW wallpaper? Tell us what you need and we'll create it for you!</p>
+        
+        <div class="custom-wallpaper-options">
+            <div class="custom-option" data-option="specific-model">
+                <i class="fas fa-car"></i>
+                <div>
+                    <h4>Specific BMW Model</h4>
+                    <p>Custom wallpaper for your exact BMW model</p>
+                </div>
+            </div>
+            
+            <div class="custom-option" data-option="personal-text">
+                <i class="fas fa-font"></i>
+                <div>
+                    <h4>With Personal Text</h4>
+                    <p>Add your name, quote, or special text</p>
+                </div>
+            </div>
+            
+            <div class="custom-option" data-option="color-theme">
+                <i class="fas fa-fill-drip"></i>
+                <div>
+                    <h4>Specific Color Theme</h4>
+                    <p>Custom colors matching your preferences</p>
+                </div>
+            </div>
+            
+            <div class="custom-option" data-option="special-effect">
+                <i class="fas fa-magic"></i>
+                <div>
+                    <h4>Special Effects</h4>
+                    <p>Neon, glow, motion blur, or other effects</p>
+                </div>
+            </div>
+        </div>
+        
+        <a href="https://wa.me/923074537856?text=Hi%20BMW%20Wallpaper%20Elite%2C%20I%20want%20to%20customize%20my%20wallpaper.%20Please%20let%20me%20know%20the%20details%20and%20pricing." target="_blank" class="btn-primary">
+            <i class="fab fa-whatsapp"></i> Contact for Custom Wallpaper
+        </a>
+    </div>
+    
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923074537856?text=Congratulations!%20We%20are%20just%20dropping%20you%20your%20wallpaper.%20🎉%20Please%20check%20your%20WhatsApp%20for%20download%20links." target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header with Sticky Navigation -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">🏁</span>
+                <span>IA Perma's Store</span>
+            </a>
+            
+            <button class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#shop" class="nav-link">Shop</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="#shop" class="shop-btn">
+                        <i class="fas fa-bolt"></i>
+                        <span>Shop Now</span>
+                    </a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="mainContent">
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <div class="container hero-content">
+                    <h1>Premium BMW Wallpapers & Live Wallpapers 🏁</h1>
+                    <p class="hero-subtitle">Designed for true BMW lovers. Instant download. Mobile optimized.</p>
+                    <a href="#shop" class="cta-button" id="heroCta">Get Wallpapers</a>
+                </div>
+            </div>
+            
+            <div class="container">
+                <!-- Custom Wallpaper Banner -->
+                <div class="custom-banner" id="customBanner">
+                    <div class="custom-banner-content">
+                        <i class="fas fa-star"></i>
+                        <div class="custom-banner-text">Want a Custom BMW Wallpaper? Click here to request!</div>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <!-- Featured Products -->
+                <section class="featured-products">
+                    <h2 class="section-title">Featured Collections</h2>
+                    <div class="products-grid">
+                        <div class="glass-card product-card">
+                            <img src="https://images.unsplash.com/photo-1555212697-194d092e3b8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="BMW M4 Wallpaper" class="product-image" loading="lazy">
+                            <h3 class="product-title">BMW Wallpaper Pack</h3>
+                            <p>High-resolution static wallpapers for all BMW models</p>
+                            <div class="product-price">$9.99</div>
+                            <a href="#product-1" class="btn-outline view-details">View Details</a>
+                        </div>
+                        
+                        <div class="glass-card product-card">
+                            <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="BMW Live Wallpaper" class="product-image" loading="lazy">
+                            <h3 class="product-title">BMW Live Wallpaper Pack</h3>
+                            <p>Dynamic live wallpapers with smooth animations</p>
+                            <div class="product-price">$14.99</div>
+                            <a href="#product-2" class="btn-outline view-details">View Details</a>
+                        </div>
+                        
+                        <div class="glass-card product-card">
+                            <img src="https://images.unsplash.com/photo-1580274455191-1c62238fa333?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="BMW Ultimate Bundle" class="product-image" loading="lazy">
+                            <h3 class="product-title">BMW Ultimate Bundle</h3>
+                            <p>Complete collection of static and live wallpapers</p>
+                            <div class="product-price">$19.99 <span style="color: var(--neon-cyan); font-size: 1rem;">(Best Value)</span></div>
+                            <a href="#product-3" class="btn-outline view-details">View Details</a>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Social Proof -->
+                <section class="social-proof">
+                    <p class="social-proof-text">"Loved by BMW fans worldwide"</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </section>
+                
+                <!-- Simple Explanation Steps -->
+                <section class="steps">
+                    <h2 class="section-title">How It Works</h2>
+                    <div class="steps-container">
+                        <div class="glass-card step">
+                            <div class="step-number">1</div>
+                            <h3>Choose Wallpaper</h3>
+                            <p>Browse our premium collection of BMW wallpapers and select your favorites.</p>
+                        </div>
+                        
+                        <div class="glass-card step">
+                            <div class="step-number">2</div>
+                            <h3>Pay Securely</h3>
+                            <p>Complete your purchase using our secure payment methods.</p>
+                        </div>
+                        
+                        <div class="glass-card step">
+                            <div class="step-number">3</div>
+                            <h3>Get Instant Access</h3>
+                            <p>Download your wallpapers immediately after payment confirmation.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+        
+        <!-- Shop Page -->
+        <section id="shop" class="page hidden">
+            <div class="page-header">
+                <div class="container">
+                    <h1>BMW Wallpaper Shop</h1>
+                    <p>Premium collections for true BMW enthusiasts</p>
+                </div>
+            </div>
+            
+            <div class="container">
+                <!-- Custom Wallpaper Banner -->
+                <div class="custom-banner" id="customBannerShop">
+                    <div class="custom-banner-content">
+                        <i class="fas fa-magic"></i>
+                        <div class="custom-banner-text">Looking for something specific? Request a custom BMW wallpaper!</div>
+                        <i class="fas fa-palette"></i>
+                    </div>
+                </div>
+                
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="glass-card product-card">
+                        <img src="lucid-origin_Close-up_interior_shot_of_a_BMW_at_night_glowing_ambient_lighting_in_blue_and_pu-0.jpg" alt="BMW Wallpaper Pack" class="product-image" loading="lazy">
+                        <h3 class="product-title">BMW Wallpaper Pack</h3>
+                        <p>A collection of 50+ high-resolution static wallpapers featuring various BMW models from classic to modern.</p>
+                        <div class="product-price">$9.99</div>
+                        <a href="#product-1" class="btn-outline view-details">View Details</a>
+                    </div>
+                    
+                    <!-- Product 2 -->
+                    <div class="glass-card product-card">
+                        <img src="lucid-origin_First-person_POV_view_from_inside_a_BMW_M5_driving_through_a_city_at_night_steer-0.jpg" alt="BMW Live Wallpaper Pack" class="product-image" loading="lazy">
+                        <h3 class="product-title">BMW Live Wallpaper Pack</h3>
+                        <p>25+ dynamic live wallpapers with smooth animations, perfect for showing off your BMW passion.</p>
+                        <div class="product-price">$14.99</div>
+                        <a href="#product-2" class="btn-outline view-details">View Details</a>
+                    </div>
+                    
+                    <!-- Product 3 -->
+                    <div class="glass-card product-card">
+                        <img src="lucid-origin_Ultra-realistic_BMW_M4_parked_on_a_wet_city_street_at_night_cinematic_lighting_n-0.jpg" alt="BMW Ultimate Bundle" class="product-image" loading="lazy">
+                        <h3 class="product-title">BMW Ultimate Bundle</h3>
+                        <p>The complete collection: all static wallpapers + all live wallpapers + exclusive bonus content.</p>
+                        <div class="product-price">$19.99 <span class="text-neon">(Save 20%)</span></div>
+                        <a href="#product-3" class="btn-outline view-details">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Product Detail Pages -->
+        <section id="product-1" class="page hidden">
+            <div class="product-detail container">
+                <div class="product-gallery">
+                    <img src="https://images.unsplash.com/photo-1555212697-194d092e3b8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="BMW Wallpaper Pack Preview" class="gallery-main" id="mainImage1">
+                    <div class="gallery-thumbs">
+                        <img src="https://images.unsplash.com/photo-1555212697-194d092e3b8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Thumb 1" class="thumb active" data-main="https://images.unsplash.com/photo-1555212697-194d092e3b8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+                        <img src="https://images.unsplash.com/photo-1555212697-194d092e3b8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Thumb 2" class="thumb" data-main="https://images.unsplash.com/photo-1555212697-194d092e3b8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+                        <img src="https://images.unsplash.com/photo-1555212697-194d092e3b8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Thumb 3" class="thumb" data-main="https://images.unsplash.com/photo-1555212697-194d092e3b8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+                    </div>
+                </div>
+                
+                <div class="product-info">
+                    <h1>BMW Wallpaper Pack</h1>
+                    <p class="product-price">$9.99</p>
+                    <p>A premium collection of high-resolution BMW wallpapers that will turn any screen into a stage for stirring emotion and exquisite technology.</p>
+                    
+                    <div class="product-info-list glass-card mt-lg">
+                        <h3 class="mb-md">What's Included:</h3>
+                        <div class="info-item">
+                            <span>Wallpapers</span>
+                            <span>50+ High-resolution images</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Resolution</span>
+                            <span>Up to 4K UHD</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Device Compatibility</span>
+                            <span>Android & iPhone</span>
+                        </div>
+                        <div class="info-item">
+                            <span>File Format</span>
+                            <span>PNG (Optimized)</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Delivery</span>
+                            <span class="text-gradient">Instant Digital Download</span>
+                        </div>
+                    </div>
+                    
+                    <button class="cta-button buy-now-btn" data-product="BMW Wallpaper Pack" data-price="9.99">Buy Now</button>
+                    
+                    <!-- Custom Wallpaper Callout -->
+                    <div class="custom-banner mt-lg" style="background: var(--gradient-custom);">
+                        <div class="custom-banner-content">
+                            <i class="fas fa-paint-brush"></i>
+                            <div class="custom-banner-text">Want this wallpaper with your custom text or colors? Request a custom version!</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="product-2" class="page hidden">
+            <div class="product-detail container">
+                <div class="product-gallery">
+                    <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="BMW Live Wallpaper Pack Preview" class="gallery-main" id="mainImage2">
+                    <div class="gallery-thumbs">
+                        <img src="lucid-origin_Close-up_interior_shot_of_a_BMW_at_night_glowing_ambient_lighting_in_blue_and_pu-0.jpg" alt="Thumb 1" class="thumb active" data-main="https://images.unsplash.com/photo-1553440569-bcc63803a83d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+                        <img src="lucid-origin_First-person_POV_view_from_inside_a_BMW_M5_driving_through_a_city_at_night_steer-0.jpg" alt="Thumb 2" class="thumb" data-main="https://images.unsplash.com/photo-1553440569-bcc63803a83d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+                        <img src="lucid-origin_Ultra-realistic_BMW_M4_parked_on_a_wet_city_street_at_night_cinematic_lighting_n-0.jpg" alt="Thumb 3" class="thumb" data-main="https://images.unsplash.com/photo-1553440569-bcc63803a83d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+                    </div>
+                </div>
+                
+                <div class="product-info">
+                    <h1>BMW Live Wallpaper Pack</h1>
+                    <p class="product-price">$14.99</p>
+                    <p>Dynamic live wallpapers that bring your favorite BMW models to life with smooth animations and stunning visual effects.</p>
+                    
+                    <div class="product-info-list glass-card mt-lg">
+                        <h3 class="mb-md">What's Included:</h3>
+                        <div class="info-item">
+                            <span>Live Wallpapers</span>
+                            <span>25+ Animated designs</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Resolution</span>
+                            <span>Full HD & 4K</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Device Compatibility</span>
+                            <span>Android & iPhone (Live Photo)</span>
+                        </div>
+                        <div class="info-item">
+                            <span>File Format</span>
+                            <span>MP4 & Live Photo format</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Delivery</span>
+                            <span class="text-gradient">Instant Digital Download</span>
+                        </div>
+                    </div>
+                    
+                    <button class="cta-button buy-now-btn" data-product="BMW Live Wallpaper Pack" data-price="14.99">Buy Now</button>
+                    
+                    <!-- Custom Wallpaper Callout -->
+                    <div class="custom-banner mt-lg" style="background: var(--gradient-custom);">
+                        <div class="custom-banner-content">
+                            <i class="fas fa-film"></i>
+                            <div class="custom-banner-text">Want a custom animated wallpaper? We can create one for you!</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="product-3" class="page hidden">
+            <div class="product-detail container">
+                <div class="product-gallery">
+                    <img src="https://images.unsplash.com/photo-1580274455191-1c62238fa333?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="BMW Ultimate Bundle Preview" class="gallery-main" id="mainImage3">
+                    <div class="gallery-thumbs">
+                        <img src="https://images.unsplash.com/photo-1580274455191-1c62238fa333?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Thumb 1" class="thumb active" data-main="https://images.unsplash.com/photo-1580274455191-1c62238fa333?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+                        <img src="https://images.unsplash.com/photo-1580274455191-1c62238fa333?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Thumb 2" class="thumb" data-main="https://images.unsplash.com/photo-1580274455191-1c62238fa333?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+                        <img src="https://images.unsplash.com/photo-1580274455191-1c62238fa333?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Thumb 3" class="thumb" data-main="https://images.unsplash.com/photo-1580274455191-1c62238fa333?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+                    </div>
+                </div>
+                
+                <div class="product-info">
+                    <h1>BMW Ultimate Bundle</h1>
+                    <p class="product-price">$19.99 <span class="text-neon">(Best Value)</span></p>
+                    <p>The complete BMW wallpaper experience featuring exclusive designs from classic models to the latest high-performance machines.</p>
+                    
+                    <div class="product-info-list glass-card mt-lg">
+                        <h3 class="mb-md">What's Included:</h3>
+                        <div class="info-item">
+                            <span>Total Wallpapers</span>
+                            <span>75+ (Static + Live)</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Exclusive Content</span>
+                            <span>10+ Bonus Designs</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Device Compatibility</span>
+                            <span>Android, iPhone, iPad, Desktop</span>
+                        </div>
+                        <div class="info-item">
+                            <span>File Formats</span>
+                            <span>PNG, MP4, Live Photo</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Delivery</span>
+                            <span class="text-gradient">Instant Digital Download</span>
+                        </div>
+                    </div>
+                    
+                    <button class="cta-button buy-now-btn" data-product="BMW Ultimate Bundle" data-price="19.99">Buy Now</button>
+                    
+                    <!-- Custom Wallpaper Callout -->
+                    <div class="custom-banner mt-lg" style="background: var(--gradient-custom);">
+                        <div class="custom-banner-content">
+                            <i class="fas fa-crown"></i>
+                            <div class="custom-banner-text">Get the ultimate custom wallpaper experience tailored just for you!</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Checkout Flow -->
+        <section id="checkout" class="page hidden">
+            <div class="checkout-container container">
+                <h1 class="text-center mb-md">Complete Your Purchase</h1>
+                <p class="text-center mb-lg">Follow these simple steps to get your premium BMW wallpapers</p>
+                
+                <!-- Custom Wallpaper Banner -->
+                <div class="custom-banner mb-lg" id="customBannerCheckout">
+                    <div class="custom-banner-content">
+                        <i class="fas fa-gift"></i>
+                        <div class="custom-banner-text">Want a custom wallpaper as a gift? Contact us for personalized designs!</div>
+                    </div>
+                </div>
+                
+                <!-- Step 1: Location Selection -->
+                <div class="checkout-step active" id="step1">
+                    <div class="glass-card">
+                        <h2 class="mb-md">Step 1: Where are you from?</h2>
+                        <p class="mb-lg">Select your location to see available payment options</p>
+                        
+                        <div class="location-options">
+                            <div class="location-option" data-location="pakistan">
+                                <h3>Pakistan</h3>
+                                <p>Easypaisa & Bank Transfer</p>
+                            </div>
+                            
+                            <div class="location-option" data-location="other">
+                                <h3>Other Countries</h3>
+                                <p>International Payment Options</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-lg">
+                            <button class="btn-secondary" id="backToShop">Back to Shop</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 2: Pakistan Payment Options -->
+                <div class="checkout-step" id="step2-pakistan">
+                    <div class="glass-card">
+                        <h2 class="mb-md">Step 2: Payment Details (Pakistan)</h2>
+                        <p class="mb-md">Please complete the payment using the details below:</p>
+                        
+                        <div class="payment-details">
+                            <h3 class="mb-md text-gradient">Available Payment Methods:</h3>
+                            
+                            <div class="payment-method">
+                                <div class="payment-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <div>
+                                    <h3>Easypaisa</h3>
+                                    <p>Send payment to: <strong>+92 307 4537856</strong></p>
+                                    <p class="text-neon">(Account Name: IMAM AHMAD)</p>
+                                    <p class="mt-sm"><small>Easypaisa is a mobile account system available for all networks in Pakistan. You can download the app from <a href="https://easypaisa.onelink.me/cw4d/q9y8ba5v" target="_blank" class="text-gradient">Play Store</a> or <a href="https://easypaisa.onelink.me/cw4d/d16aphk9" target="_blank" class="text-gradient">App Store</a>.</small></p>
+                                </div>
+                            </div>
+                            
+                            <div class="payment-method">
+                                <div class="payment-icon">
+                                    <i class="fas fa-university"></i>
+                                </div>
+                                <div>
+                                    <h3>Bank Transfer</h3>
+                                    <div class="payment-info">
+                                        <p><strong>Account Title:</strong> IMAM AHMAD</p>
+                                        <p><strong>Account No.:</strong> 1642203431007092</p>
+                                        <p><strong>Account Currency:</strong> PKR</p>
+                                        <p><strong>Branch Address:</strong> UNIVERSAL DIGITAL CENTER</p>
+                                        <p><strong>Account Category:</strong> Current</p>
+                                        <p><strong>IBAN:</strong> PK29MUCB1642203431007092</p>
+                                        <p><strong>Branch Code:</strong> 5191</p>
+                                        <p><strong>SWIFT Code:</strong> MUCBPKKA</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-lg">
+                                <p><strong class="text-neon">Important:</strong> After making the payment, please upload a screenshot of the payment confirmation and provide your WhatsApp number below.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-lg">
+                            <h3 class="mb-md">Upload Payment Proof</h3>
+                            
+                            <div class="form-group">
+                                <label class="form-label">Selected Product:</label>
+                                <input type="text" class="form-input" id="selectedProduct" readonly>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">Amount Paid:</label>
+                                <input type="text" class="form-input" id="selectedAmount" readonly>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">Upload Payment Screenshot:</label>
+                                <div class="file-upload" id="fileUpload">
+                                    <div class="file-upload-icon">
+                                        <i class="fas fa-cloud-upload-alt"></i>
+                                    </div>
+                                    <p>Click to upload payment screenshot</p>
+                                    <p><small>Supported formats: JPG, PNG, PDF (Max 5MB)</small></p>
+                                    <input type="file" id="paymentProof" accept="image/*,.pdf" class="hidden">
+                                </div>
+                                <div id="fileName" class="mt-sm text-gradient"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">Your WhatsApp Number:</label>
+                                <input type="tel" class="form-input" id="whatsappNumber" placeholder="e.g., 0307-4537856" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <button class="btn-primary" id="submitPayment">Submit Payment Details</button>
+                            </div>
+                            
+                            <div class="mt-md">
+                                <button class="btn-secondary" id="backToLocation">Change Location</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 2: Other Countries -->
+                <div class="checkout-step" id="step2-other">
+                    <div class="glass-card">
+                        <h2 class="mb-md">Step 2: International Payments</h2>
+                        
+                        <div class="payment-details">
+                            <h3 class="mb-md text-gradient">International payment options coming soon.</h3>
+                            <p class="mb-lg">For now, please contact us directly on WhatsApp for assistance with your purchase.</p>
+                            
+                            <div class="text-center">
+                                <a href="https://wa.me/923074537856?text=Hi%20BMW%20Wallpaper%20Elite%2C%20I%20need%20assistance%20with%20an%20international%20purchase." target="_blank" class="btn-primary" style="width: auto; display: inline-flex; align-items: center; gap: 10px;">
+                                    <i class="fab fa-whatsapp"></i> Contact us on WhatsApp
+                                </a>
+                                <p class="mt-md"><small>Click above to open WhatsApp with our team for immediate assistance</small></p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-lg">
+                            <button class="btn-secondary" id="backToLocation2">Change Location</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 3: Confirmation -->
+                <div class="checkout-step" id="step3-confirmation">
+                    <div class="glass-card success-message">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        
+                        <h2 class="mb-md">✅ Payment Successful!</h2>
+                        <p class="mb-md">Thank you for your purchase.</p>
+                        
+                        <div class="payment-details" style="max-width: 600px; margin: 0 auto;">
+                            <p><strong class="text-neon">Congratulations! We are just dropping you your wallpaper. 🎉</strong></p>
+                            <p class="mt-md">Please don't worry — our team will contact you shortly and deliver your wallpapers directly to your WhatsApp.</p>
+                            <p>You will receive your wallpaper files within 2 minutes of payment confirmation.</p>
+                        </div>
+                        
+                        <div class="mt-lg">
+                            <a href="https://wa.me/923074537856?text=Congratulations!%20We%20are%20just%20dropping%20you%20your%20wallpaper.%20🎉%20Please%20check%20your%20WhatsApp%20for%20download%20links." target="_blank" class="btn-primary" style="width: auto; display: inline-flex; align-items: center; gap: 10px;">
+                                <i class="fab fa-whatsapp"></i> Open WhatsApp for Download
+                            </a>
+                        </div>
+                        
+                        <div class="mt-lg">
+                            <a href="#home" class="btn-secondary" style="width: auto;">Return to Home</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Page -->
+        <section id="about" class="page hidden">
+            <div class="about-content container">
+                <h1 class="text-center mb-md">About BMW Wallpaper Elite</h1>
+                
+                <!-- Custom Wallpaper Banner -->
+                <div class="custom-banner mb-lg">
+                    <div class="custom-banner-content">
+                        <i class="fas fa-heart"></i>
+                        <div class="custom-banner-text">We create custom wallpapers for BMW enthusiasts worldwide!</div>
+                    </div>
+                </div>
+                
+                <div class="glass-card">
+                    <p class="mb-md">We are BMW enthusiasts creating premium wallpapers for car lovers worldwide.</p>
+                    
+                    <p>Inspired by the sheer driving pleasure that BMW represents, our mission is to bring that excitement to your digital devices. From the iconic BMW M models to the luxurious 7 Series and innovative electric i models, we capture the essence of BMW's design and performance in every wallpaper.</p>
+                    
+                    <p class="mt-md">Our wallpapers are meticulously crafted to showcase the striking exterior design, elegant interiors, and dynamic proportions that make each BMW model unique. Whether it's the precise crease lines, the distinctive Hofmeister kink, or the characteristic kidney grille, we ensure every detail is represented in the highest resolution.</p>
+                    
+                    <p class="mt-md">We believe that your device's wallpaper should reflect your passion. That's why we create these premium wallpapers — to let you carry your love for BMW with you everywhere, turning every screen into a celebration of automotive excellence.</p>
+                    
+                    <div class="mt-lg custom-banner" style="background: var(--gradient-custom);">
+                        <div class="custom-banner-content">
+                            <i class="fas fa-paint-brush"></i>
+                            <div class="custom-banner-text">We specialize in custom BMW wallpaper creation. Tell us your vision!</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Page -->
+        <section id="contact" class="page hidden">
+            <div class="contact-content container">
+                <h1 class="text-center mb-md">Contact Us</h1>
+                <p class="text-center mb-lg">Get in touch with our team for any questions or support</p>
+                
+                <!-- Custom Wallpaper Banner -->
+                <div class="custom-banner mb-lg">
+                    <div class="custom-banner-content">
+                        <i class="fas fa-comments"></i>
+                        <div class="custom-banner-text">Ready to create your custom BMW wallpaper? Contact us now!</div>
+                    </div>
+                </div>
+                
+                <div class="contact-options">
+                    <a href="https://wa.me/923074537856?text=Hi%20BMW%20Wallpaper%20Elite%2C%20I%20have%20a%20question%20about%20your%20wallpapers." target="_blank" class="contact-option glass-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h3>WhatsApp</h3>
+                            <p>Click to chat with us directly</p>
+                            <p><strong>+92 307 4537856</strong></p>
+                            <p><small>Fastest response time</small></p>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.instagram.com/bmwwallpaperelite" target="_blank" class="contact-option glass-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div>
+                            <h3>Instagram</h3>
+                            <p>Follow us for previews and updates</p>
+                            <p><strong>@bmwwallpaperelite</strong></p>
+                            <p><small>Latest BMW wallpaper previews</small></p>
+                        </div>
+                    </a>
+                    
+                    <a href="mailto:iaperma63@gmail.com" class="contact-option glass-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p><strong>iaperma63@gmail.com</strong></p>
+                            <p>Business inquiries only</p>
+                            <p><small>We respond within 24 hours</small></p>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="glass-card mt-lg">
+                    <h3 class="mb-md">Custom Wallpaper Services</h3>
+                    <p>We specialize in creating custom BMW wallpapers tailored to your exact specifications. Whether you want a specific BMW model, personalized text, custom colors, or special effects, we can bring your vision to life.</p>
+                    <p class="mt-sm">Our custom wallpaper services include:</p>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li style="list-style-type: disc; margin-bottom: 8px;"><strong>Specific BMW Models:</strong> Any BMW model from classic to modern</li>
+                        <li style="list-style-type: disc; margin-bottom: 8px;"><strong>Personalized Text:</strong> Add your name, quote, or special message</li>
+                        <li style="list-style-type: disc; margin-bottom: 8px;"><strong>Custom Colors:</strong> Match your car's color or your preferred palette</li>
+                        <li style="list-style-type: disc; margin-bottom: 8px;"><strong>Special Effects:</strong> Neon glow, motion blur, light trails, etc.</li>
+                        <li style="list-style-type: disc;"><strong>Multi-Device Optimization:</strong> Perfect for phone, tablet, and desktop</li>
+                    </ul>
+                    <p class="mt-md">Contact us on WhatsApp to discuss your custom wallpaper requirements and pricing!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">BMW Wallpaper Elite</div>
+                    <p>Premium digital wallpapers for true BMW enthusiasts. Contact: +92 307 4537856</p>
+                    <p class="mt-sm"><strong>Custom Wallpaper Services Available!</strong></p>
+                </div>
+                
+                <div>
+                    <h3 class="mb-md">Quick Links</h3>
+                    <ul>
+                        <li class="mb-sm"><a href="#home" class="footer-link">Home</a></li>
+                        <li class="mb-sm"><a href="#shop" class="footer-link">Shop</a></li>
+                        <li class="mb-sm"><a href="#about" class="footer-link">About</a></li>
+                        <li><a href="#contact" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="mb-md">Custom Services</h3>
+                    <p><small>We create custom BMW wallpapers with personalized text, specific models, custom colors, and special effects. Contact us for a quote!</small></p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 BMW Wallpaper Elite. All rights reserved. | Contact: +92 307 4537856 | Email: iaperma63@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script>
+        // DOM Elements
+        const navToggle = document.getElementById('navToggle');
+        const navMenu = document.getElementById('navMenu');
+        const header = document.getElementById('header');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const pages = document.querySelectorAll('.page');
+        const heroCta = document.getElementById('heroCta');
+        const viewDetailsButtons = document.querySelectorAll('.view-details');
+        const buyNowButtons = document.querySelectorAll('.buy-now-btn');
+        const locationOptions = document.querySelectorAll('.location-option');
+        const backToShopBtn = document.getElementById('backToShop');
+        const backToLocationBtn = document.getElementById('backToLocation');
+        const backToLocation2Btn = document.getElementById('backToLocation2');
+        const submitPaymentBtn = document.getElementById('submitPayment');
+        const fileUpload = document.getElementById('fileUpload');
+        const paymentProof = document.getElementById('paymentProof');
+        const fileName = document.getElementById('fileName');
+        const selectedProduct = document.getElementById('selectedProduct');
+        const selectedAmount = document.getElementById('selectedAmount');
+        const thumbs = document.querySelectorAll('.thumb');
+        
+        // Custom Wallpaper Elements
+        const customTrigger = document.getElementById('customTrigger');
+        const customPanel = document.getElementById('customPanel');
+        const customOverlay = document.getElementById('customOverlay');
+        const customClose = document.getElementById('customClose');
+        const customBanners = document.querySelectorAll('.custom-banner');
+        const customOptions = document.querySelectorAll('.custom-option');
+        
+        // Current checkout state
+        let checkoutState = {
+            step: 1,
+            location: null,
+            product: null,
+            amount: null
+        };
+        
+        // Initialize the website
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set up mobile navigation toggle
+            navToggle.addEventListener('click', toggleMobileMenu);
+            
+            // Set up smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', handleNavClick);
+            });
+            
+            // Set up header scroll effect
+            window.addEventListener('scroll', handleHeaderScroll);
+            
+            // Set up product detail gallery
+            thumbs.forEach(thumb => {
+                thumb.addEventListener('click', handleThumbClick);
+            });
+            
+            // Set up checkout flow
+            setupCheckoutFlow();
+            
+            // Set up file upload
+            setupFileUpload();
+            
+            // Set up custom wallpaper features
+            setupCustomWallpaper();
+            
+            // Initialize with home page
+            showPage('home');
+            
+            // Update header on initial scroll
+            handleHeaderScroll();
+        });
+        
+        // Set up custom wallpaper features
+        function setupCustomWallpaper() {
+            // Open custom panel when trigger is clicked
+            if (customTrigger) {
+                customTrigger.addEventListener('click', function() {
+                    openCustomPanel();
+                });
+            }
+            
+            // Close custom panel when close button is clicked
+            if (customClose) {
+                customClose.addEventListener('click', function() {
+                    closeCustomPanel();
+                });
+            }
+            
+            // Close custom panel when overlay is clicked
+            if (customOverlay) {
+                customOverlay.addEventListener('click', function() {
+                    closeCustomPanel();
+                });
+            }
+            
+            // Open custom panel when any custom banner is clicked
+            customBanners.forEach(banner => {
+                banner.addEventListener('click', function() {
+                    openCustomPanel();
+                });
+            });
+            
+            // Handle custom option selection
+            customOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    const optionType = this.getAttribute('data-option');
+                    let message = '';
+                    
+                    switch(optionType) {
+                        case 'specific-model':
+                            message = 'Hi BMW Wallpaper Elite, I want a custom wallpaper for a specific BMW model.';
+                            break;
+                        case 'personal-text':
+                            message = 'Hi BMW Wallpaper Elite, I want a custom wallpaper with personal text.';
+                            break;
+                        case 'color-theme':
+                            message = 'Hi BMW Wallpaper Elite, I want a custom wallpaper with a specific color theme.';
+                            break;
+                        case 'special-effect':
+                            message = 'Hi BMW Wallpaper Elite, I want a custom wallpaper with special effects.';
+                            break;
+                        default:
+                            message = 'Hi BMW Wallpaper Elite, I want to customize my wallpaper.';
+                    }
+                    
+                    // Encode the message for URL
+                    const encodedMessage = encodeURIComponent(message);
+                    const whatsappUrl = `https://wa.me/923074537856?text=${encodedMessage}`;
+                    
+                    // Close panel and open WhatsApp
+                    closeCustomPanel();
+                    setTimeout(() => {
+                        window.open(whatsappUrl, '_blank');
+                    }, 300);
+                });
+            });
+            
+            // Close panel with Escape key
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape' && customPanel.classList.contains('active')) {
+                    closeCustomPanel();
+                }
+            });
+        }
+        
+        // Open custom wallpaper panel
+        function openCustomPanel() {
+            customPanel.classList.add('active');
+            customOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        // Close custom wallpaper panel
+        function closeCustomPanel() {
+            customPanel.classList.remove('active');
+            customOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        
+        // Toggle mobile menu
+        function toggleMobileMenu() {
+            navMenu.classList.toggle('active');
+            navToggle.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        }
+        
+        // Handle navigation clicks
+        function handleNavClick(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href').substring(1);
+            
+            // Close mobile menu if open
+            if (navMenu.classList.contains('active')) {
+                toggleMobileMenu();
+            }
+            
+            // Handle special cases (checkout)
+            if (targetId === 'checkout') {
+                showPage('checkout');
+                updateActiveNav('checkout');
+            } else {
+                showPage(targetId);
+                updateActiveNav(targetId);
+            }
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        // Show specific page
+        function showPage(pageId) {
+            pages.forEach(page => {
+                page.classList.add('hidden');
+                page.classList.remove('active');
+            });
+            
+            const targetPage = document.getElementById(pageId);
+            if (targetPage) {
+                targetPage.classList.remove('hidden');
+                targetPage.classList.add('active');
+                
+                if (pageId === 'checkout') {
+                    resetCheckoutFlow();
+                }
+            }
+        }
+        
+        // Update active navigation link
+        function updateActiveNav(pageId) {
+            navLinks.forEach(link => {
+                const linkTarget = link.getAttribute('href').substring(1);
+                if (linkTarget === pageId) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        }
+        
+        // Handle header scroll effect
+        function handleHeaderScroll() {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        }
+        
+        // Handle thumbnail click in product galleries
+        function handleThumbClick() {
+            const mainImageUrl = this.getAttribute('data-main');
+            const productId = this.closest('.product-detail').id;
+            const mainImage = document.querySelector(`#${productId} .gallery-main`);
+            
+            if (mainImage) {
+                mainImage.src = mainImageUrl;
+            }
+            
+            this.parentElement.querySelectorAll('.thumb').forEach(thumb => {
+                thumb.classList.remove('active');
+            });
+            this.classList.add('active');
+        }
+        
+        // Set up checkout flow
+        function setupCheckoutFlow() {
+            buyNowButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const product = this.getAttribute('data-product');
+                    const price = this.getAttribute('data-price');
+                    
+                    checkoutState.product = product;
+                    checkoutState.amount = price;
+                    
+                    showPage('checkout');
+                    updateActiveNav('checkout');
+                });
+            });
+            
+            viewDetailsButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    showPage(targetId);
+                    updateActiveNav(targetId);
+                });
+            });
+            
+            locationOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    const location = this.getAttribute('data-location');
+                    
+                    locationOptions.forEach(opt => {
+                        opt.classList.remove('selected');
+                    });
+                    this.classList.add('selected');
+                    
+                    checkoutState.location = location;
+                    
+                    setTimeout(() => {
+                        document.querySelectorAll('.checkout-step').forEach(step => {
+                            step.classList.remove('active');
+                        });
+                        
+                        if (location === 'pakistan') {
+                            if (checkoutState.product && checkoutState.amount) {
+                                selectedProduct.value = checkoutState.product;
+                                selectedAmount.value = '$' + checkoutState.amount;
+                            }
+                            
+                            document.getElementById('step2-pakistan').classList.add('active');
+                        } else {
+                            document.getElementById('step2-other').classList.add('active');
+                        }
+                    }, 300);
+                });
+            });
+            
+            if (backToShopBtn) {
+                backToShopBtn.addEventListener('click', function() {
+                    showPage('shop');
+                    updateActiveNav('shop');
+                });
+            }
+            
+            if (backToLocationBtn) {
+                backToLocationBtn.addEventListener('click', function() {
+                    document.querySelectorAll('.checkout-step').forEach(step => {
+                        step.classList.remove('active');
+                    });
+                    document.getElementById('step1').classList.add('active');
+                });
+            }
+            
+            if (backToLocation2Btn) {
+                backToLocation2Btn.addEventListener('click', function() {
+                    document.querySelectorAll('.checkout-step').forEach(step => {
+                        step.classList.remove('active');
+                    });
+                    document.getElementById('step1').classList.add('active');
+                });
+            }
+            
+            if (submitPaymentBtn) {
+                submitPaymentBtn.addEventListener('click', function() {
+                    const whatsappNumber = document.getElementById('whatsappNumber').value;
+                    
+                    if (!whatsappNumber) {
+                        alert('Please enter your WhatsApp number.');
+                        return;
+                    }
+                    
+                    if (!paymentProof.files.length) {
+                        alert('Please upload a payment screenshot.');
+                        return;
+                    }
+                    
+                    const originalText = this.innerHTML;
+                    this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+                    this.disabled = true;
+                    
+                    setTimeout(() => {
+                        document.querySelectorAll('.checkout-step').forEach(step => {
+                            step.classList.remove('active');
+                        });
+                        document.getElementById('step3-confirmation').classList.add('active');
+                        
+                        console.log('Admin notification: New payment received');
+                        console.log('Product:', checkoutState.product);
+                        console.log('Amount:', checkoutState.amount);
+                        console.log('WhatsApp:', whatsappNumber);
+                        console.log('File:', paymentProof.files[0].name);
+                        
+                        this.innerHTML = originalText;
+                        this.disabled = false;
+                    }, 1500);
+                });
+            }
+        }
+        
+        // Set up file upload
+        function setupFileUpload() {
+            if (fileUpload && paymentProof) {
+                fileUpload.addEventListener('click', function() {
+                    paymentProof.click();
+                });
+                
+                paymentProof.addEventListener('change', function() {
+                    if (this.files.length > 0) {
+                        fileName.textContent = `Selected file: ${this.files[0].name}`;
+                    } else {
+                        fileName.textContent = '';
+                    }
+                });
+            }
+        }
+        
+        // Reset checkout flow
+        function resetCheckoutFlow() {
+            document.querySelectorAll('.checkout-step').forEach(step => {
+                step.classList.remove('active');
+            });
+            document.getElementById('step1').classList.add('active');
+            
+            locationOptions.forEach(option => {
+                option.classList.remove('selected');
+            });
+            
+            if (selectedProduct) selectedProduct.value = '';
+            if (selectedAmount) selectedAmount.value = '';
+            if (document.getElementById('whatsappNumber')) document.getElementById('whatsappNumber').value = '';
+            if (paymentProof) paymentProof.value = '';
+            if (fileName) fileName.textContent = '';
+            
+            checkoutState.step = 1;
+            checkoutState.location = null;
+        }
+        
+        // Image lazy loading
+        function lazyLoadImages() {
+            const images = document.querySelectorAll('img[loading="lazy"]');
+            
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.src = img.dataset.src;
+                        imageObserver.unobserve(img);
+                    }
+                });
+            });
+            
+            images.forEach(img => {
+                if (!img.dataset.src) {
+                    img.dataset.src = img.src;
+                }
+                imageObserver.observe(img);
+            });
+        }
+        
+        window.addEventListener('load', lazyLoadImages);
+    </script>
+</body>
+</html>
